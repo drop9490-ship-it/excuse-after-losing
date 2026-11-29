@@ -3,6 +3,7 @@
 
 Writes one fixed line to /output/entry.txt (the competition deliverable).
 Deterministic: the same constant string on every run, no network, no input.
+Verified twice locally: two runs to different output dirs, byte-identical entry.txt.
 # v2: docstring touch — entry text unchanged, still the same constant.
 """
 
